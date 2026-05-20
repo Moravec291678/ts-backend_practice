@@ -1,0 +1,104 @@
+*,
+html,
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  width: 350px;
+  padding: 25px;
+  border-radius: 25px;
+  height: 350px;
+  position: relative;
+  background: #2a7b9b;
+  background: linear-gradient(
+    45deg,
+    rgba(42, 123, 155, 1) 0%,
+    rgba(249, 235, 250, 1) 0%,
+    rgba(242, 213, 243, 1) 100%
+  );
+}
+
+.modal-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-top h2 {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #350b23;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.modal-wavesurfer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.modal-wavesurfer button {
+  background: none;
+  border: none;
+  transition: all 0.1s;
+  opacity: 0.6;
+}
+
+.modal-wavesurfer button:hover {
+  cursor: pointer;
+  opacity: 0.8;
+  scale: 1.04;
+}
+
+.modal-wavesurfer-mic {
+  width: 50px;
+  height: 50px;
+}
+
+@keyframes bounce {
+  0% {
+    transform: translateY(5px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+  100% {
+    transform: translateY(5px);
+  }
+}
+
+.modal-wavesurfer-voice {
+  width: 100px;
+  animation: bounce 1.5s infinite;
+}
+
+.modal-close-btn {
+  background: none;
+  border: none;
+  transition: all 0.1s;
+  opacity: 0.6;
+}
+
+.modal-close-btn:hover {
+  cursor: pointer;
+  opacity: 0.8;
+  scale: 1.04;
+}
+
+.modal-close-btn img {
+  width: 30px;
+}
